@@ -16,7 +16,7 @@ class ExperienceController extends Controller
         $educations = [
             (object)[
                 'school_name' => 'Politeknik Indonusa Surakarta',
-                'degree' => 'Software Engineering Technology',
+                'degree' => 'Bachelor of Applied Software Engineering Technology (Semester 5)',
                 'start_year' => '2024',
                 'end_year' => null,
             ],
@@ -40,11 +40,26 @@ class ExperienceController extends Controller
             ],
         ];
 
-        $experiences = Experience::orderBy('year', 'desc')->get()->unique(fn($item) => trim($item->title));
+        $internship = (object)[
+            'role' => 'Industrial Practice Intern',
+            'company' => 'PT ABSystem Technology Solution',
+            'period' => 'July 20 – October 23, 2026',
+            'highlights' => [
+                'Developed the ideation for the Moobi Klinik product profile website, covering pricing package design, the payment and account activation flow, the trial policy, and article categories.',
+                'Analyzed competitor websites (ProKlinik, MyMedica, ICONIX, and Klinik RME) to inform feature planning and user experience design.',
+                'Studied the business flow of channel managers and Online Travel Agent (OTA) integration within the Moobi Hotel product.',
+                'Analyzed the Moobi Hotel product to identify features adaptable for a boarding house (kos) management system.',
+                'Developed marketing ideas for a resort restaurant as part of a channel manager project.',
+                'Assisted with Human Resources (HR) activities.',
+            ],
+        ];
+
+        $experiences = Experience::all()->unique(fn($item) => trim($item->title));
         $targets = Target::all()->unique(fn($item) => trim($item->title));
 
         return [
             'educations' => $educations,
+            'internship' => $internship,
             'experiences' => $experiences,
             'targets' => $targets
         ];

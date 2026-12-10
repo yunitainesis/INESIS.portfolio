@@ -14,24 +14,39 @@ class SkillSeeder extends Seeder
     {
         Skill::truncate();
 
-        Skill::create([
-            'name' => 'JavaScript',
-            'type' => 'technical'
-        ]);
+        $technicalSkills = [
+            'JavaScript',
+            'Python',
+            'PHP',
+            'CSS',
+            'Node.js',
+            'Laravel',
+            'Git / GitHub',
+            'Visual Studio Code',
+            'MySQL',
+            'Visual FoxPro',
+            'Rule-Based System Design',
+        ];
 
-        Skill::create([
-            'name' => 'PHP',
-            'type' => 'technical'
-        ]);
+        foreach ($technicalSkills as $name) {
+            Skill::create([
+                'name' => $name,
+                'type' => 'technical',
+            ]);
+        }
 
-        Skill::create([
-            'name' => 'Python',
-            'type' => 'technical'
-        ]);
+        $softSkills = [
+            'Public Speaking',
+            'Team Collaboration',
+            'Project Coordination',
+            'Financial Administration',
+        ];
 
-        Skill::create([
-            'name' => 'Public Speaking',
-            'type' => 'soft'
-        ]);
+        foreach ($softSkills as $name) {
+            Skill::create([
+                'name' => $name,
+                'type' => 'soft',
+            ]);
+        }
     }
 }

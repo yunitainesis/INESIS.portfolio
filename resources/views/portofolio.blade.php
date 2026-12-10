@@ -103,7 +103,7 @@
                         <svg class="w-4 h-4 sm:w-6 sm:h-6 animate-[spin_6s_linear_infinite]" viewBox="0 0 24 24" fill="currentColor">
                             <path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z" />
                         </svg>
-                        <span class="font-serif italic font-bold tracking-widest text-[9px] sm:text-sm text-brand-espresso uppercase">Creative Developer</span>
+                        <span class="font-serif italic font-bold tracking-widest text-[9px] sm:text-sm text-brand-espresso uppercase">Software Engineering Student</span>
                         <svg class="w-4 h-4 sm:w-6 sm:h-6 animate-[spin_6s_linear_infinite]" viewBox="0 0 24 24" fill="currentColor">
                             <path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z" />
                         </svg>
@@ -113,7 +113,7 @@
                         <span class="italic text-brand-terracotta">Yunita Inesis Putri Cahyani</span>
                     </h1>
                     <p class="text-[10px] sm:text-base lg:text-lg text-brand-mocha mb-6 sm:mb-10 max-w-xl font-medium leading-relaxed">
-                        A 4th-semester Software Engineering Technology student at Politeknik Indonusa Surakarta with a deep passion for web and desktop application development. I possess foundational experience in PHP, JavaScript, and Python to build lightweight applications, and I am committed to learning new technologies in an industrial environment.
+                        A 5th-semester Software Engineering Technology student at Politeknik Indonusa Surakarta with a strong interest in web, desktop, and Internet of Things (IoT) development. Having completed an industrial internship at a software company, I possess foundational experience in PHP, JavaScript, and Python, along with technical documentation and financial administration—committed to continuously learning new technologies in an industrial environment.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-2 sm:gap-4 w-full sm:w-auto">
                         <a href="#projects" class="portfolio-btn inline-flex justify-center items-center px-4 py-2 sm:px-8 sm:py-4 rounded-full text-[10px] sm:text-base text-center shadow-md">
@@ -151,7 +151,7 @@
                             </div>
                             <div>
                                 <p class="text-[10px] sm:text-xs text-brand-mocha font-bold uppercase tracking-wider">Status</p>
-                                <p class="text-xs sm:text-sm lg:text-base text-brand-espresso font-bold">4th Semester Student</p>
+                                <p class="text-xs sm:text-sm lg:text-base text-brand-espresso font-bold">5th Semester Student</p>
                             </div>
                         </div>
                     </div>
@@ -163,7 +163,7 @@
         <section id="about" class="py-6 sm:py-10 lg:py-12 relative scroll-mt-20">
             <div class="max-w-4xl mx-auto px-6 sm:px-12 text-center">
                 <h3 class="text-xl sm:text-3xl md:text-5xl font-serif font-bold text-brand-espresso leading-tight mb-4">
-                    \"I believe in blending <span class="italic text-brand-terracotta">aesthetic design</span> with robust engineering to create meaningful digital experiences.\"
+                    "I believe in blending <span class="italic text-brand-terracotta">aesthetic design</span> with robust engineering to create meaningful digital experiences."
                 </h3>
                 <p class="text-brand-mocha text-lg leading-relaxed max-w-3xl mx-auto">
                     Currently pursuing my studies in Software Engineering Technology, I enjoy tackling complex problems and transforming them into simple, beautiful, and intuitive interfaces. My journey involves continuous learning, exploring new frameworks, and contributing to projects that challenge my current skill set.
@@ -198,9 +198,9 @@
                         <svg class="absolute -right-4 -top-4 w-32 h-32 text-white/10 group-hover:rotate-90 transition-transform duration-1000" viewBox="0 0 24 24" fill="currentColor">
                             <path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z" />
                         </svg>
-                        <h3 class="text-xs uppercase tracking-[0.2em] text-white/80 font-bold mb-2 relative z-10">IPK/GPA</h3>
-                        <p class="text-5xl sm:text-6xl font-serif font-bold relative z-10 drop-shadow-sm">3.8</p>
-                        <p class="text-sm font-medium mt-2 text-white/90 relative z-10">Semester 3</p>
+                        <h3 class="text-xs uppercase tracking-[0.2em] text-white/80 font-bold mb-2 relative z-10">IPK / GPA</h3>
+                        <p class="text-5xl sm:text-6xl font-serif font-bold relative z-10 drop-shadow-sm">3.9 <span class="text-2xl sm:text-3xl font-normal text-white/80">/ 4.0</span></p>
+                        <p class="text-sm font-medium mt-2 text-white/90 relative z-10">Latest Transcript (Semester 4)</p>
                     </div>
 
                     <!-- Semester & Major -->
@@ -209,16 +209,16 @@
                             <div class="w-12 h-12 rounded-2xl bg-brand-tukucream flex items-center justify-center text-brand-espresso group-hover:-translate-y-1 transition-transform border border-brand-latte/30">
                                 <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
                             </div>
-                            <span class="text-2xl sm:text-3xl font-serif font-bold text-brand-terracotta">Sem. 4</span>
+                            <span class="text-2xl sm:text-3xl font-serif font-bold text-brand-terracotta">Sem. 5</span>
                         </div>
                         <div>
                             <h3 class="text-xs uppercase tracking-[0.2em] text-brand-mocha font-bold mb-2">Study Program</h3>
-                            <p class="text-lg sm:text-xl font-bold text-brand-espresso leading-snug">Software Engineering Technology</p>
+                            <p class="text-lg sm:text-xl font-bold text-brand-espresso leading-snug">Bachelor of Applied Software Engineering Technology</p>
                         </div>
                     </div>
 
                     <!-- Institution -->
-                    <div class="portfolio-card p-6 sm:p-8 lg:col-span-2 bg-brand-latte/20 border-none shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-6 group">
+                    <div class="portfolio-card p-6 sm:p-8 lg:col-span-2 bg-brand-latte/20 border-none shadow-sm flex flex-col justify-between gap-6 group">
                         <div class="flex items-start gap-6">
                             <div class="w-16 h-16 rounded-3xl bg-white flex items-center justify-center text-brand-espresso shadow-sm shrink-0 group-hover:-translate-y-1 transition-transform border border-brand-latte/30">
                                 <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
@@ -226,7 +226,15 @@
                             <div>
                                 <h3 class="text-xs uppercase tracking-[0.2em] text-brand-mocha font-bold mb-2">Educational Institution</h3>
                                 <p class="text-xl sm:text-2xl md:text-3xl font-serif font-bold text-brand-espresso">Politeknik Indonusa Surakarta</p>
-                                <p class="text-brand-terracotta font-semibold mt-1">Surakarta, Indonesia</p>
+                                <p class="text-brand-terracotta font-semibold mt-1">Surakarta, Indonesia • 2024 – Present</p>
+                            </div>
+                        </div>
+                        <div class="pt-4 border-t border-brand-latte/40">
+                            <p class="text-[11px] uppercase tracking-[0.18em] text-brand-mocha font-bold mb-2.5">Relevant Courses</p>
+                            <div class="flex flex-wrap gap-2">
+                                @foreach(['Web Programming', 'Mobile Programming', 'Artificial Intelligence', 'Software Analysis & Design', 'Internet of Things', 'Distributed Systems'] as $course)
+                                    <span class="px-3 py-1 rounded-full bg-white/80 text-brand-espresso text-xs font-medium border border-brand-latte/40">{{ $course }}</span>
+                                @endforeach
                             </div>
                         </div>
                     </div>
@@ -294,15 +302,28 @@
                     </div>
                 </div>
                 
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 sm:gap-6">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
                     @foreach($projects as $index => $project)
                     <div class="portfolio-card bg-white border border-brand-latte/30 shadow-sm hover:shadow-lg transition-all duration-400 overflow-hidden group flex flex-col">
                         {{-- Image --}}
                         <div class="overflow-hidden relative">
-                            @if(Str::startsWith($project->image_url, ['http://', 'https://']))
-                                <img src="{{ $project->image_url }}" alt="{{ $project->title }}" class="w-full h-44 object-cover group-hover:scale-105 transition-all duration-600">
+                            @if($project->image_url)
+                                @if(Str::startsWith($project->image_url, ['http://', 'https://']))
+                                    <img src="{{ $project->image_url }}" alt="{{ $project->title }}" class="w-full h-44 object-cover group-hover:scale-105 transition-all duration-600">
+                                @else
+                                    <img src="{{ asset($project->image_url) }}" alt="{{ $project->title }}" class="w-full h-44 object-cover group-hover:scale-105 transition-all duration-600">
+                                @endif
                             @else
-                                <img src="{{ asset($project->image_url) }}" alt="{{ $project->title }}" class="w-full h-44 object-cover group-hover:scale-105 transition-all duration-600">
+                                <div class="w-full h-44 bg-gradient-to-br from-brand-tukucream via-brand-latte/25 to-brand-terracotta/15 flex flex-col items-center justify-center p-6 text-center">
+                                    <div class="w-12 h-12 rounded-2xl bg-white/90 border border-brand-latte/40 flex items-center justify-center text-brand-terracotta shadow-sm mb-2 group-hover:scale-110 transition-transform">
+                                        @if(Str::contains($project->category, 'IoT'))
+                                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/></svg>
+                                        @else
+                                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg>
+                                        @endif
+                                    </div>
+                                    <span class="text-[11px] font-serif italic text-brand-mocha">{{ $project->tech_stack }}</span>
+                                </div>
                             @endif
                             {{-- Category badge overlay --}}
                             <span class="absolute top-3 left-3 px-2.5 py-1 text-[10px] font-bold tracking-widest uppercase bg-white/90 backdrop-blur-sm rounded-full text-brand-espresso shadow-sm border border-brand-latte/30">{{ $project->category }}</span>
@@ -311,12 +332,19 @@
                         <div class="p-5 flex flex-col flex-grow">
                             <span class="inline-block mb-2 text-[10px] font-semibold tracking-widest uppercase text-brand-terracotta">{{ $project->tech_stack }}</span>
                             <h3 class="text-base font-bold font-serif text-brand-espresso mb-2 leading-snug">{{ $project->title }}</h3>
-                            <p class="text-brand-mocha text-xs leading-relaxed flex-grow mb-4">{{ Str::limit($project->description, 120) }}</p>
-                            <a href="{{ $project->github_link ?? '#' }}" target="_blank" class="inline-flex items-center gap-2 text-xs font-bold text-brand-espresso hover:text-brand-terracotta transition-colors mt-auto group/link">
-                                <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.161 22 16.418 22 12c0-5.523-4.477-10-10-10z"></path></svg>
-                                View on GitHub
-                                <svg class="w-3 h-3 group-hover/link:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
-                            </a>
+                            <p class="text-brand-mocha text-xs leading-relaxed flex-grow mb-4">{{ Str::limit($project->description, 220) }}</p>
+                            @if($project->github_link)
+                                <a href="{{ $project->github_link }}" target="_blank" class="inline-flex items-center gap-2 text-xs font-bold text-brand-espresso hover:text-brand-terracotta transition-colors mt-auto group/link">
+                                    <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.161 22 16.418 22 12c0-5.523-4.477-10-10-10z"></path></svg>
+                                    View on GitHub
+                                    <svg class="w-3 h-3 group-hover/link:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
+                                </a>
+                            @else
+                                <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-mocha/80 mt-auto">
+                                    <svg class="w-3.5 h-3.5 text-brand-terracotta" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+                                    Academic Project
+                                </span>
+                            @endif
                         </div>
                     </div>
                     @endforeach
@@ -324,13 +352,39 @@
             </div>
         </section>
 
-        <!-- Experience (Org & Volunteer) -->
+        <!-- Experience (Internship, Academic, Org & Volunteer) -->
         <section id="experience" class="py-8 sm:py-12 lg:py-16 relative scroll-mt-20">
             <div class="max-w-5xl mx-auto px-6 sm:px-12">
                 <div class="text-center mb-6 sm:mb-16">
-                    <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold font-serif mb-4"><span class="italic text-brand-terracotta">Experience</span> & Volunteer.</h2>
-                    <p class="text-brand-mocha font-medium">My active involvement in organizations and community events.</p>
+                    <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold font-serif mb-4"><span class="italic text-brand-terracotta">Internship</span> & Experience.</h2>
+                    <p class="text-brand-mocha font-medium">My industrial internship, academic assistance, organizational leadership, and community involvement.</p>
                 </div>
+
+                <!-- Featured Internship Experience -->
+                @if(isset($internship))
+                <div class="portfolio-card p-6 sm:p-8 lg:p-10 bg-white border border-brand-terracotta/30 shadow-md mb-8 relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 w-36 h-36 bg-brand-terracotta/10 rounded-bl-full -z-10 group-hover:scale-110 transition-transform duration-500"></div>
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+                        <div>
+                            <span class="inline-block px-3 py-1 bg-brand-terracotta text-white text-[11px] font-bold uppercase tracking-wider rounded-full mb-3">Internship Experience</span>
+                            <h3 class="text-xl sm:text-2xl font-bold font-serif text-brand-espresso">{{ $internship->role }}</h3>
+                            <p class="text-brand-terracotta font-semibold mt-1">{{ $internship->company }}</p>
+                        </div>
+                        <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-tukucream border border-brand-latte/50 text-xs font-bold text-brand-espresso w-fit shrink-0">
+                            <svg class="w-4 h-4 text-brand-terracotta" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                            {{ $internship->period }}
+                        </span>
+                    </div>
+                    <ul class="grid grid-cols-1 md:grid-cols-2 gap-3.5 text-brand-mocha text-sm leading-relaxed">
+                        @foreach($internship->highlights as $highlight)
+                        <li class="flex items-start gap-2.5">
+                            <span class="w-1.5 h-1.5 rounded-full bg-brand-terracotta mt-2 shrink-0"></span>
+                            <span>{{ $highlight }}</span>
+                        </li>
+                        @endforeach
+                    </ul>
+                </div>
+                @endif
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
                     @foreach($experiences as $experience)
@@ -352,14 +406,36 @@
             <div class="max-w-7xl mx-auto px-6 sm:px-12 lg:px-20">
                 <div class="text-center mb-8 sm:mb-16">
                     <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold font-serif mb-4">My <span class="italic text-brand-terracotta">Certificates</span>.</h2>
-                    <p class="text-brand-mocha font-medium">Recognition and participation in professional development.</p>
+                    <p class="text-brand-mocha font-medium">Recognition, internship completion, and participation in professional development.</p>
                 </div>
                 
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 max-w-6xl mx-auto">
-                    <!-- Certificate 1: Peserta Workshop -->
-                    <!-- Certificate 1: Peserta Workshop -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 max-w-5xl mx-auto">
+                    <!-- Certificate 1: Industrial Internship -->
                     <div class="portfolio-card overflow-hidden bg-white border border-brand-latte/30 shadow-sm hover:shadow-xl transition-all duration-500 group flex flex-col h-full">
-                        <div class="relative h-48 sm:h-64 bg-brand-latte/10 overflow-hidden flex items-center justify-center border-b border-brand-latte/20">
+                        <div class="relative aspect-[4/3] w-full bg-brand-latte/10 overflow-hidden flex items-center justify-center border-b border-brand-latte/20">
+                            <img src="{{ asset('assets/img/sertif_magang.jpeg') }}" alt="Industrial Internship Certificate - PT ABSystem Technology Solution" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="p-6 sm:p-8 flex flex-col justify-between flex-grow">
+                            <div>
+                                <div class="flex items-center gap-3 mb-4">
+                                    <div class="w-10 h-10 rounded-xl bg-brand-terracotta/15 flex items-center justify-center text-brand-terracotta shrink-0 border border-brand-terracotta/20">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                                    </div>
+                                    <h3 class="text-lg sm:text-xl font-bold font-serif text-brand-espresso leading-snug">Industrial Internship Certificate</h3>
+                                </div>
+                                <p class="text-brand-mocha text-sm leading-relaxed mb-6">
+                                    Certificate of internship completion in Software Development at PT ABSystem Technology Solution (Aug 1 – Oct 31, 2026 • No. MG/ABS/004/X/2026).
+                                </p>
+                            </div>
+                            <a href="{{ asset('assets/img/sertif_magang.jpeg') }}" target="_blank" class="inline-flex items-center text-brand-terracotta font-bold text-sm hover:gap-2 transition-all mt-auto w-fit">
+                                Open Document <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 2: Peserta Workshop -->
+                    <div class="portfolio-card overflow-hidden bg-white border border-brand-latte/30 shadow-sm hover:shadow-xl transition-all duration-500 group flex flex-col h-full">
+                        <div class="relative aspect-[4/3] w-full bg-brand-latte/10 overflow-hidden flex items-center justify-center border-b border-brand-latte/20">
                             <!-- Responsive Canvas PDF Preview (renders beautifully on mobile & desktop) -->
                             <canvas data-pdf="{{ asset('assets/img/peserta_workshop.pdf') }}" class="pdf-canvas w-full h-full object-contain pointer-events-none"></canvas>
                         </div>
@@ -383,7 +459,7 @@
  
                     <!-- Certificate 2: Panitia Workshop -->
                     <div class="portfolio-card overflow-hidden bg-white border border-brand-latte/30 shadow-sm hover:shadow-xl transition-all duration-500 group flex flex-col h-full">
-                        <div class="relative h-48 sm:h-64 bg-brand-latte/10 overflow-hidden flex items-center justify-center border-b border-brand-latte/20">
+                        <div class="relative aspect-[4/3] w-full bg-brand-latte/10 overflow-hidden flex items-center justify-center border-b border-brand-latte/20">
                             <!-- Responsive Canvas PDF Preview (renders beautifully on mobile & desktop) -->
                             <canvas data-pdf="{{ asset('assets/img/panitia_workshop.pdf') }}" class="pdf-canvas w-full h-full object-contain pointer-events-none"></canvas>
                         </div>
@@ -407,7 +483,7 @@
  
                     <!-- Certificate 3: Seminar AI USAHID -->
                     <div class="portfolio-card overflow-hidden bg-white border border-brand-latte/30 shadow-sm hover:shadow-xl transition-all duration-500 group flex flex-col h-full">
-                        <div class="relative h-48 sm:h-64 bg-brand-latte/10 overflow-hidden flex items-center justify-center border-b border-brand-latte/20">
+                        <div class="relative aspect-[4/3] w-full bg-brand-latte/10 overflow-hidden flex items-center justify-center border-b border-brand-latte/20">
                             <!-- Responsive Canvas PDF Preview (renders beautifully on mobile & desktop) -->
                             <canvas data-pdf="{{ asset('assets/img/seminar AI USAHID.pdf') }}" class="pdf-canvas w-full h-full object-contain pointer-events-none"></canvas>
                         </div>
@@ -436,12 +512,12 @@
             </div>
         </section>
 
-        <!-- Target Magang -->
+        <!-- Future Targets -->
         <section id="targets" class="py-8 sm:py-12 lg:py-16 relative bg-brand-tukucream/50 border-t border-brand-latte/30 scroll-mt-20">
             <div class="max-w-6xl mx-auto px-6 sm:px-12 relative z-10">
                 <div class="text-center mb-6 sm:mb-16">
-                    <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold font-serif mb-4">Targets After <span class="italic text-brand-terracotta">Internship</span>.</h2>
-                    <p class="text-brand-mocha font-medium max-w-xl mx-auto">Projects I aim to build and implement applying my internship experience.</p>
+                    <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold font-serif mb-4">Future <span class="italic text-brand-terracotta">Project Targets</span>.</h2>
+                    <p class="text-brand-mocha font-medium max-w-xl mx-auto">Real-world applications I aim to build and implement next applying my internship experience.</p>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -480,10 +556,14 @@
                         I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions.
                     </p>
                     
-                    <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                    <div class="flex flex-col sm:flex-row flex-wrap justify-center items-center gap-4">
                         <a href="mailto:yunitaines5@gmail.com" class="flex items-center gap-3 px-8 py-4 bg-brand-espresso text-white rounded-full font-medium hover:bg-brand-terracotta transition-colors shadow-lg hover:shadow-xl hover:-translate-y-1 w-full sm:w-auto justify-center">
                             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
                             Email Me
+                        </a>
+                        <a href="https://www.linkedin.com/in/yunita-inesis-putri-cahyani" target="_blank" class="flex items-center gap-3 px-8 py-4 bg-[#0A66C2] text-white rounded-full font-medium hover:bg-[#004182] transition-colors shadow-lg hover:shadow-xl hover:-translate-y-1 w-full sm:w-auto justify-center">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                            LinkedIn
                         </a>
                         <a href="https://github.com/yunitainesis" target="_blank" class="flex items-center gap-3 px-8 py-4 bg-white text-brand-espresso border border-brand-latte rounded-full font-medium hover:bg-brand-tukucream transition-colors shadow-sm hover:shadow-md hover:-translate-y-1 w-full sm:w-auto justify-center">
                             <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.161 22 16.418 22 12c0-5.523-4.477-10-10-10z"></path></svg>

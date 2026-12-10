@@ -22,10 +22,11 @@ class PortfolioController extends Controller
         $experienceData = (new ExperienceController())->getData();
         
         $educations = $experienceData['educations'];
+        $internship = $experienceData['internship'];
         $experiences = $experienceData['experiences'];
         $targets = $experienceData['targets'];
 
         // Tetap menampilkan view yang sama dengan data yang sama
-        return view('portofolio', compact('educations', 'skills', 'projects', 'experiences', 'targets'));
+        return view('portofolio', compact('educations', 'internship', 'skills', 'projects', 'experiences', 'targets'));
     }
 }

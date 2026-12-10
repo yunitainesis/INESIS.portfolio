@@ -15,17 +15,31 @@ class ExperienceSeeder extends Seeder
         \App\Models\Experience::truncate();
 
         \App\Models\Experience::create([
-            'title' => 'HIMAPROTEKSA',
-            'role' => 'General Treasurer',
-            'year' => '2026',
-            'description' => "Managing and overseeing the organization's financial administration, ensuring transparent budgeting and efficient fund allocation for all student association activities.",
+            'title' => 'Health Information Management Study Program',
+            'role' => "Lecturer's Personal Assistant",
+            'year' => 'August 2026 – Present',
+            'description' => 'Providing academic and administrative support to a lecturer in the Health Information Management Study Program at Politeknik Indonusa Surakarta.',
         ]);
 
         \App\Models\Experience::create([
-            'title' => 'Solo Anggrek Festival',
+            'title' => 'HIMAPROTEKSA (Himpunan Mahasiswa Teknologi Rekayasa Perangkat Lunak)',
+            'role' => 'General Treasurer',
+            'year' => '2026 – Present (2 Terms: 2026 & 2026/2027)',
+            'description' => "Managing the organization's financial administration and preparing periodic budget reports to ensure transparency of funds across two consecutive terms.",
+        ]);
+
+        \App\Models\Experience::create([
+            'title' => 'Sego Berkah Solo',
+            'role' => 'Secretary & Treasurer',
+            'year' => '2026 – Present',
+            'description' => 'Managing organizational correspondence and financial administration for this Surakarta social community, including official letters, donor financial reports, and program fund recording.',
+        ]);
+
+        \App\Models\Experience::create([
+            'title' => 'Solo Anggrek Festival 2025',
             'role' => 'Committee Member',
             'year' => '2025',
-            'description' => 'Organized and facilitated event operations for the festival, coordinating with various stakeholders to ensure a smooth and successful exhibition.',
+            'description' => 'Participated in field coordination and technical implementation to ensure the success of national-scale festival events.',
         ]);
     }
 }
